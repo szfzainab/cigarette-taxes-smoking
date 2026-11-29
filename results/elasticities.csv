@@ -1,0 +1,8 @@
+model,design,elasticity,se,ci_low,ci_high,first_stage_F,n
+"OLS, 1995 cross-section",OLS,-1.4065,0.2609,-1.9179,-0.8951,,48
+"IV, 1995 cross-section",IV: sales tax,-1.1434,0.3723,-1.8731,-0.4137,44.7305,48
+"OLS, 10-year change",OLS,-1.056,0.1602,-1.3701,-0.7419,,48
+"IV, 10-year change (sales tax)",IV: sales tax,-0.938,0.2075,-1.3447,-0.5313,33.6741,48
+"IV, 10-year change (cigarette tax)",IV: cigarette tax,-1.3425,0.2287,-1.7907,-0.8943,107.1829,48
+"IV, 10-year change (both taxes)",IV: both taxes,-1.2024,0.1969,-1.5884,-0.8164,88.6162,48
+"Two-way FE panel, 1963-92",FE,-1.0231,0.2177,-1.4498,-0.5963,,1380

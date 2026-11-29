@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cigtax"
+version = "0.1.0"
+description = "Price elasticity of cigarette demand: IV and panel estimates from US state data"
+authors = [{ name = "Syeda Zainab Fatima" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest", "statsmodels"]
+
+[tool.setuptools]
+packages = ["cigtax"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

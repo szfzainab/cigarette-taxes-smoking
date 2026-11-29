@@ -1,0 +1,10 @@
+{
+  "preferred_elasticity": -1.202,
+  "preferred_se": 0.197,
+  "first_stage_F": 88.6,
+  "packs_change_from_10pct_price_rise_pct": -12.0,
+  "range_across_designs": [
+    -1.41,
+    -0.94
+  ]
+}
